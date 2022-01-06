@@ -39,7 +39,9 @@ To satisfy the use cases above, we likely require the following entities and att
 Some thoughts as to the components that may be required.
 
 ## Command Provider
-TBD
+
+This component would indicate that an entity is capable of providing commands to be executed by the player.  It would likely just be a linked list of command uuids.
 
 ## Inventory
-TBD
+
+This component indicates this entity can contain other entities.  For instance, a room may contain players or items.  A character may contain items.  Probably need some mechanism to control what can contain what.
